@@ -1,0 +1,170 @@
+{
+  "app_token": "160908e1db5fab173e4af455fc2664211555916bd6ee1d0ee7a9dc5962625f58",
+  "options": [
+    {
+      "value": "D",
+      "label": "District and Sessions Judge, North-East, KKD",
+      "disabled": true
+    },
+    {
+      "value": "1^5",
+      "label": "5-Sh. Puneet Pahwa-ASJ/SPECIAL.JUDGE(NDPS)",
+      "disabled": false
+    },
+    {
+      "value": "1^45",
+      "label": "45-Sh. Shankar Narayanan-Additional Sessions Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^413",
+      "label": "413-Ms. Sukhvinder Kaur-Principal District and Sessions Judge -  North-East District",
+      "disabled": false
+    },
+    {
+      "value": "1^423",
+      "label": "423-Ms. Twinkle Wadhwa-Additional Sessions Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^429",
+      "label": "429-Sh. Aashish Gupta-District Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^442",
+      "label": "442-Sh. Praveen Singh-Additional Sessions Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^476",
+      "label": "476-Mr. Devender Nain-Presiding Officer-MACT",
+      "disabled": false
+    },
+    {
+      "value": "1^763",
+      "label": "763-Sh. Gorakh Nath Pandey-District Judge (Commercial Court)",
+      "disabled": false
+    },
+    {
+      "value": "1^764",
+      "label": "764-Ms. Richa Parihar-Additional Sessions Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^765",
+      "label": "765-Ms. Gomati Manocha-District Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^766",
+      "label": "766-Sh. Babru Bhan-Additional Sessions Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^767",
+      "label": "767-Sh. Ajay Gulati-II-Additional Sessions Judge",
+      "disabled": false
+    },
+    {
+      "value": "1^768",
+      "label": "768-Sh. Balwinder Singh-Additional Sessions Judge",
+      "disabled": false
+    },
+    {
+      "value": "D",
+      "label": "Chief Metropolitan Magistrate, North-East, KKD",
+      "disabled": true
+    },
+    {
+      "value": "2^18",
+      "label": "18-Sh. Pankaj Rai-Judicial Magistrate First Class",
+      "disabled": false
+    },
+    {
+      "value": "2^35",
+      "label": "35-Sh. Deepak  Kumar I-Chief Judicial Magistrate",
+      "disabled": false
+    },
+    {
+      "value": "2^63",
+      "label": "63-Sh. Anmol Nohria-Judicial Magistrate First Class",
+      "disabled": false
+    },
+    {
+      "value": "2^460",
+      "label": "460-Sh. Tushar Gupta-Addl. Chief Judicial Magistrate",
+      "disabled": false
+    },
+    {
+      "value": "2^462",
+      "label": "462-Ms. Neha Barupal-Judicial Magistrate First Class (Mahila Court)-01",
+      "disabled": false
+    },
+    {
+      "value": "2^763",
+      "label": "763-Ms. Kanika Agarwal-Judicial Magistrate First Class",
+      "disabled": false
+    },
+    {
+      "value": "2^765",
+      "label": "765-Sh. Aakash Mohan Singh-Judicial Magistrate First Class (NI Act) Digital Court",
+      "disabled": false
+    },
+    {
+      "value": "2^766",
+      "label": "766-Ms. Sonika-Judicial Magistrate First Class (Mahila Court)-02",
+      "disabled": false
+    },
+    {
+      "value": "2^767",
+      "label": "767-Ms. Isra Zaidi-Judicial Magistrate First Class",
+      "disabled": false
+    },
+    {
+      "value": "2^768",
+      "label": "768-Ms. Pranjali Prakash-Judicial Magistrate First Class (Digital Traffic Court)",
+      "disabled": false
+    },
+    {
+      "value": "D",
+      "label": "Senior Civil Judge cum RC, North-East, KKD",
+      "disabled": true
+    },
+    {
+      "value": "3^67",
+      "label": "67-Ms. Prigya Gupta-Senior Civil Judge",
+      "disabled": false
+    },
+    {
+      "value": "3^72",
+      "label": "72-Sh. Animesh Bhaskar Mani Tripathi-ACJ/CCJ/ARC",
+      "disabled": false
+    },
+    {
+      "value": "3^104",
+      "label": "104-Sh. Ajay Kumar Malik-Judge-Small Cause Court",
+      "disabled": false
+    },
+    {
+      "value": "D",
+      "label": "Principal Judge Family Court, North East , KKD",
+      "disabled": true
+    },
+    {
+      "value": "4^1",
+      "label": "1-Hemani  Malhotra-Principal Judge, Family Court, North East Distt",
+      "disabled": false
+    },
+    {
+      "value": "4^2",
+      "label": "2-Sh. Ajay Singh Shekhawat-Judge, Family Court",
+      "disabled": false
+    },
+    {
+      "value": "4^3",
+      "label": "3-Ms. Veena Rani-Judge, Family Court-02",
+      "disabled": false
+    }
+  ]
+}
